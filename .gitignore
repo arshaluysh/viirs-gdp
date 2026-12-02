@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Google Earth Engine configuration
+gee_config.py
+credentials.json
+
+# Temporary files
+*.tmp
+*.log
