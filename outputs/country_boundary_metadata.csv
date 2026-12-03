@@ -1,0 +1,285 @@
+country_na,country_codes,regions,boundary_count
+Abyei Area,UU,Africa,1
+Afghanistan,AF,S Asia,1
+Akrotiri,AX,SW Asia,1
+Aksai Chin,UU,S Asia,1
+Albania,AL,Europe,1
+Algeria,AG,Africa,1
+American Samoa,AQ,Oceania,1
+Andorra,AN,Europe,1
+Angola,AO,Africa,1
+Anguilla,AV,Caribbean,1
+Antarctica,AY,Antarctica,4
+Antigua & Barbuda,AC,Caribbean,1
+Argentina,AR,South America,1
+Armenia,AM,SW Asia,1
+Aruba,AA,Caribbean,1
+Ashmore & Cartier Is,AT,SE Asia,1
+Australia,AS,Australia,1
+Austria,AU,Europe,1
+Azerbaijan,AJ,SW Asia,1
+"Bahamas, The",BF,North America,1
+Bahrain,BA,SW Asia,1
+Bangladesh,BG,S Asia,1
+Barbados,BB,Caribbean,1
+Belarus,BO,Europe,1
+Belgium,BE,Europe,1
+Belize,BH,Central America,1
+Benin,BN,Africa,1
+Bermuda,BD,North America,1
+Bhutan,BT,S Asia,1
+Bir Tawil,EG,Africa,1
+Bolivia,BL,South America,1
+Bosnia & Herzegovina,BK,Europe,1
+Botswana,BC,Africa,1
+Bouvet Island,BV,S Atlantic,1
+Brazil,BR,South America,1
+British Indian Ocean Terr,IO,Indian Ocean,1
+British Virgin Is,VI,Caribbean,1
+Brunei,BX,SE Asia,1
+Bulgaria,BU,Europe,1
+Burkina Faso,UV,Africa,1
+Burma,BM,SE Asia,1
+Burundi,BY,Africa,1
+Cabo Verde,CV,Africa,1
+Cambodia,CB,SE Asia,1
+Cameroon,CM,Africa,1
+Canada,CA,North America,8
+Cayman Is,CJ,Caribbean,1
+Central African Rep,CT,Africa,1
+Chad,CD,Africa,1
+Chile,CI,South America,1
+China,CH,E Asia,4
+Christmas I,KT,Indian Ocean,1
+Clipperton Island,IP,North America,1
+Cocos (Keeling) Is,CK,Indian Ocean,1
+Colombia,CO,South America,1
+Comoros,CN,Africa,1
+Cook Is,CW,Oceania,1
+Coral Sea Is,CR,Australia,1
+Costa Rica,CS,Central America,1
+Cote d'Ivoire,IV,Africa,1
+Croatia,HR,Europe,1
+Cuba,CU,Caribbean,2
+Curacao,UC,Caribbean,1
+Cyprus,CY,SW Asia,1
+Czechia,EZ,Europe,1
+Dem Rep of the Congo,CG,Africa,1
+Demchok Area,UU,S Asia,1
+Denmark,DA,Europe,1
+Dhekelia,DX,SW Asia,1
+Djibouti,DJ,Africa,1
+Dominica,DO,Caribbean,1
+Dominican Republic,DR,Caribbean,1
+Dragonja River Mouth,UU,Europe,1
+Dramana-Shakatoe Area,UU,S Asia,1
+Ecuador,EC,South America,1
+Egypt,EG,Africa,1
+El Salvador,ES,Central America,1
+Equatorial Guinea,EK,Africa,1
+Eritrea,ER,Africa,1
+Estonia,EN,Europe,1
+Ethiopia,ET,Africa,1
+Falkland Islands,FA,South America,1
+Faroe Is,FO,Europe,1
+Fed States of Micronesia,FM,Oceania,1
+Fiji,FJ,Oceania,1
+Finland,FI,Europe,1
+France,FR,Europe,1
+French Guiana,FG,South America,1
+French Polynesia,FP,Oceania,1
+French S & Antarctic Lands,FS,Indian Ocean,1
+Gabon,GB,Africa,1
+"Gambia, The",GA,Africa,1
+Gaza Strip,GZ,SW Asia,1
+Georgia,GG,SW Asia,1
+Germany,GM,Europe,1
+Ghana,GH,Africa,1
+Gibraltar,GI,Europe,1
+Greece,GR,Europe,1
+Greenland,GL,North America,1
+Grenada,GJ,Caribbean,1
+Guadeloupe,GP,Caribbean,1
+Guam,GQ,Oceania,1
+Guatemala,GT,Central America,1
+Guernsey,GK,Europe,1
+Guinea,GV,Africa,1
+Guinea-Bissau,PU,Africa,1
+Guyana,GY,South America,1
+Haiti,HA,Caribbean,1
+Halaib Triangle,SU,Africa,1
+Heard I & McDonald Is,HM,Indian Ocean,1
+Honduras,HO,Central America,1
+Hong Kong,HK,E Asia,1
+Hungary,HU,Europe,1
+IN-CH Small Disputed Areas,UU,S Asia,1
+Iceland,IC,Europe,1
+India,IN,S Asia,1
+Indonesia,ID,SE Asia,1
+Invernada Area,BR,South America,1
+Iran,IR,SW Asia,1
+Iraq,IZ,SW Asia,1
+Ireland,EI,Europe,1
+Isla Brasilera,UU,South America,1
+Isle of Man,IM,Europe,1
+Israel,IS,SW Asia,2
+Italy,IT,Europe,1
+Jamaica,JM,Caribbean,1
+Jan Mayen,JN,Europe,1
+Japan,JA,E Asia,1
+Jersey,JE,Europe,1
+Jordan,JO,SW Asia,1
+Kalapani Area,UU,S Asia,1
+Kazakhstan,KZ,Central Asia,1
+Kenya,KE,Africa,1
+Kiribati,KR,Oceania,1
+"Korea, North",KN,E Asia,1
+"Korea, South",KS,E Asia,1
+Korean Is. (UN Jurisdiction),UU,E Asia,1
+Kosovo,KV,Europe,1
+Koualou Area,UU,Africa,1
+Kuwait,KU,SW Asia,1
+Kyrgyzstan,KG,Central Asia,1
+Laos,LA,SE Asia,1
+Latvia,LG,Europe,1
+Lebanon,LE,SW Asia,1
+Lesotho,LT,Africa,1
+Liancourt Rocks,UU,E Asia,1
+Liberia,LI,Africa,1
+Libya,LY,Africa,1
+Liechtenstein,LS,Europe,1
+Lithuania,LH,Europe,1
+Luxembourg,LU,Europe,1
+Macau,MC,E Asia,1
+Macedonia,MK,Europe,1
+Madagascar,MA,Africa,1
+Malawi,MI,Africa,1
+Malaysia,MY,SE Asia,1
+Maldives,MV,S Asia,1
+Mali,ML,Africa,1
+Malta,MT,Europe,1
+Marshall Is,RM,Oceania,1
+Martinique,MB,Caribbean,1
+Mauritania,MR,Africa,1
+Mauritius,MP,Indian Ocean,1
+Mayotte,MF,Africa,1
+Mexico,MX,North America,1
+Moldova,MD,Europe,1
+Monaco,MN,Europe,1
+Mongolia,MG,N Asia,1
+Montenegro,MJ,Europe,1
+Montserrat,MH,Caribbean,1
+Morocco,MO,Africa,1
+Mozambique,MZ,Africa,1
+Namibia,WA,Africa,1
+Nauru,NR,Oceania,1
+Navassa I,BQ,Caribbean,1
+Nepal,NP,S Asia,1
+Netherlands,NL,Europe,1
+Netherlands (Caribbean),NL,Caribbean,1
+New Caledonia,NC,Oceania,1
+New Zealand,NZ,Oceania,1
+Nicaragua,NU,Central America,1
+Niger,NG,Africa,1
+Nigeria,NI,Africa,1
+Niue,NE,Oceania,1
+No Man's Land,NM,SW Asia,1
+Norfolk I,NF,Oceania,1
+Northern Mariana Is,CQ,Oceania,1
+Norway,NO,Europe,1
+Oman,MU,SW Asia,1
+Pakistan,PK,S Asia,1
+Palau,PS,Oceania,1
+Panama,PM,Central America,1
+Papua New Guinea,PP,Oceania,1
+Paracel Is,PF,SE Asia,1
+Paraguay,PA,South America,1
+Peru,PE,South America,1
+Philippines,RP,SE Asia,1
+Pitcairn Is,PC,Oceania,1
+Poland,PL,Europe,1
+Portugal,PO,Europe,1
+Portugal (Azores),PO,Europe,1
+Portugal (Madeira Is),PO,Africa,1
+Puerto Rico,RQ,Caribbean,1
+Qatar,QA,SW Asia,1
+Rep of the Congo,CF,Africa,1
+Reunion,RE,Indian Ocean,1
+Romania,RO,Europe,1
+Russia,RS,"Europe, N Asia",6
+Rwanda,RW,Africa,1
+S Georgia & S Sandwich Is,SX,S Atlantic,1
+Saint Lucia,ST,Caribbean,1
+Samoa,WS,Oceania,1
+San Marino,SM,Europe,1
+Sao Tome & Principe,TP,Africa,1
+Saudi Arabia,SA,SW Asia,1
+Senegal,SG,Africa,1
+Senkakus,UU,E Asia,1
+Serbia,RI,Europe,1
+Seychelles,SE,Indian Ocean,1
+Siachen-Saltoro Area,UU,S Asia,1
+Sierra Leone,SL,Africa,1
+Sinafir & Tiran Is.,UU,SW Asia,1
+Singapore,SN,SE Asia,1
+Sint Maarten,NN,Caribbean,1
+Slovakia,LO,Europe,1
+Slovenia,SI,Europe,1
+Solomon Is,BP,Oceania,1
+Somalia,SO,Africa,1
+South Africa,SF,Africa,1
+South Sudan,OD,Africa,1
+Spain,SP,Europe,1
+Spain (Africa),SP,Africa,1
+Spain (Canary Is),SP,Africa,1
+Spratly Is,PG,SE Asia,1
+Sri Lanka,CE,S Asia,1
+St Barthelemy,TB,Caribbean,1
+St Helena,SH,S Atlantic,1
+St Kitts & Nevis,SC,Caribbean,1
+St Martin,RN,Caribbean,1
+St Pierre & Miquelon,SB,North America,1
+St Vincent & the Grenadines,VC,Caribbean,1
+Sudan,SU,Africa,1
+Suriname,NS,South America,1
+Svalbard,SV,Europe,1
+Swaziland,WZ,Africa,1
+Sweden,SW,Europe,1
+Switzerland,SZ,Europe,1
+Syria,SY,SW Asia,5
+Taiwan,TW,E Asia,1
+Tajikistan,TI,Central Asia,1
+Tanzania,TZ,Africa,1
+Thailand,TH,SE Asia,1
+Timor-Leste,TT,SE Asia,1
+Togo,TO,Africa,1
+Tokelau,TL,Oceania,1
+Tonga,TN,Oceania,1
+Trinidad & Tobago,TD,Caribbean,1
+Tunisia,TS,Africa,1
+Turkey,TU,SW Asia,1
+Turkmenistan,TX,Central Asia,1
+Turks & Caicos Is,TK,North America,1
+Tuvalu,TV,Oceania,1
+US Minor Pacific Is. Refuges,UM,Oceania,1
+US Virgin Is,VQ,Caribbean,1
+Uganda,UG,Africa,1
+Ukraine,UP,Europe,1
+United Arab Emirates,AE,SW Asia,1
+United Kingdom,UK,Europe,1
+United States,US,North America,4
+United States (Alaska),US,North America,1
+United States (Hawaii),US,Oceania,1
+Uruguay,UY,South America,1
+Uzbekistan,UZ,Central Asia,1
+Vanuatu,NH,Oceania,1
+Vatican City,VT,Europe,1
+Venezuela,VE,South America,1
+Vietnam,VM,SE Asia,1
+Wake I,WQ,Oceania,1
+Wallis & Futuna,WF,Oceania,1
+West Bank,WE,SW Asia,2
+Western Sahara,WI,Africa,1
+Yemen,YM,SW Asia,1
+Zambia,ZA,Africa,1
+Zimbabwe,ZI,Africa,1
