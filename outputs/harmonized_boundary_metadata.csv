@@ -1,0 +1,217 @@
+entity_count,viirs_entities,wb_code,wb_name
+1,Qatar,QAT,Qatar
+1,Bahrain,BHR,Bahrain
+1,Iran,IRN,"Iran, Islamic Rep."
+1,Kuwait,KWT,Kuwait
+1,Azerbaijan,AZE,Azerbaijan
+1,Armenia,ARM,Armenia
+1,Georgia,GEO,Georgia
+1,Turkey,TUR,Turkiye
+1,Cyprus,CYP,Cyprus
+1,Israel,ISR,Israel
+1,Jordan,JOR,Jordan
+1,Saudi Arabia,SAU,Saudi Arabia
+1,Iraq,IRQ,Iraq
+1,Syria,SYR,Syrian Arab Republic
+1,Lebanon,LBN,Lebanon
+1,Yemen,YEM,"Yemen, Rep."
+1,Cuba,CUB,Cuba
+1,Puerto Rico,PRI,Puerto Rico (US)
+1,US Virgin Is,VIR,Virgin Islands (U.S.)
+1,British Virgin Is,VGB,British Virgin Islands
+1,Antigua & Barbuda,ATG,Antigua and Barbuda
+1,Sint Maarten,SXM,Sint Maarten (Dutch part)
+1,St Kitts & Nevis,KNA,St. Kitts and Nevis
+1,Dominica,DMA,Dominica
+1,Trinidad & Tobago,TTO,Trinidad and Tobago
+1,Grenada,GRD,Grenada
+1,Saint Lucia,LCA,St. Lucia
+1,St Vincent & the Grenadines,VCT,St. Vincent and the Grenadines
+1,Barbados,BRB,Barbados
+1,Curacao,CUW,Curacao
+1,Aruba,ABW,Aruba
+1,Dominican Republic,DOM,Dominican Republic
+1,Haiti,HTI,Haiti
+1,Jamaica,JAM,Jamaica
+1,Cayman Is,CYM,Cayman Islands
+1,Turkmenistan,TKM,Turkmenistan
+1,Kyrgyzstan,KGZ,Kyrgyz Republic
+1,Kazakhstan,KAZ,Kazakhstan
+1,Tajikistan,TJK,Tajikistan
+1,Uzbekistan,UZB,Uzbekistan
+1,Mauritius,MUS,Mauritius
+1,Seychelles,SYC,Seychelles
+1,Mexico,MEX,Mexico
+1,"Bahamas, The",BHS,"Bahamas, The"
+1,Turks & Caicos Is,TCA,Turks and Caicos Islands
+1,Bermuda,BMU,Bermuda
+1,Greenland,GRL,Greenland
+1,Canada,CAN,Canada
+1,Bolivia,BOL,Bolivia
+1,Chile,CHL,Chile
+1,Chad,TCD,Chad
+1,Malawi,MWI,Malawi
+1,Zambia,ZMB,Zambia
+1,Zimbabwe,ZWE,Zimbabwe
+1,Botswana,BWA,Botswana
+1,Namibia,NAM,Namibia
+1,Angola,AGO,Angola
+1,Burundi,BDI,Burundi
+1,Rwanda,RWA,Rwanda
+1,South Africa,ZAF,South Africa
+1,Lesotho,LSO,Lesotho
+1,Swaziland,SWZ,Eswatini
+1,Niger,NER,Niger
+1,Sudan,SDN,Sudan
+1,Libya,LBY,Libya
+1,Tunisia,TUN,Tunisia
+1,Egypt,EGY,"Egypt, Arab Rep."
+1,Eritrea,ERI,Eritrea
+1,Ethiopia,ETH,Ethiopia
+1,Djibouti,DJI,Djibouti
+1,Somalia,SOM,"Somalia, Fed. Rep."
+1,South Sudan,SSD,South Sudan
+1,Kenya,KEN,Kenya
+1,Uganda,UGA,Uganda
+1,Tanzania,TZA,Tanzania
+1,Mozambique,MOZ,Mozambique
+1,Comoros,COM,Comoros
+1,Madagascar,MDG,Madagascar
+1,Cabo Verde,CPV,Cabo Verde
+1,Mauritania,MRT,Mauritania
+1,Morocco,MAR,Morocco
+1,Algeria,DZA,Algeria
+1,Mali,MLI,Mali
+1,Burkina Faso,BFA,Burkina Faso
+1,Togo,TGO,Togo
+1,Ghana,GHA,Ghana
+1,Cote d'Ivoire,CIV,Cote d'Ivoire
+1,Guinea,GIN,Guinea
+1,Senegal,SEN,Senegal
+1,"Gambia, The",GMB,"Gambia, The"
+1,Guinea-Bissau,GNB,Guinea-Bissau
+1,Sierra Leone,SLE,Sierra Leone
+1,Liberia,LBR,Liberia
+1,Benin,BEN,Benin
+1,Nigeria,NGA,Nigeria
+1,Cameroon,CMR,Cameroon
+1,Equatorial Guinea,GNQ,Equatorial Guinea
+1,Sao Tome & Principe,STP,Sao Tome and Principe
+1,Gabon,GAB,Gabon
+1,Rep of the Congo,COG,"Congo, Rep."
+1,Central African Rep,CAF,Central African Republic
+1,Dem Rep of the Congo,COD,"Congo, Dem. Rep."
+1,Hong Kong,HKG,"Hong Kong SAR, China"
+1,Macau,MAC,"Macao SAR, China"
+1,Japan,JPN,Japan
+1,"Korea, South",KOR,"Korea, Rep."
+1,"Korea, North",PRK,"Korea, Dem. People's Rep."
+1,China,CHN,China
+1,Russia,RUS,Russian Federation
+1,Ukraine,UKR,Ukraine
+1,Romania,ROU,Romania
+1,Moldova,MDA,Moldova
+1,Finland,FIN,Finland
+1,Andorra,AND,Andorra
+1,Italy,ITA,Italy
+1,Monaco,MCO,Monaco
+1,Malta,MLT,Malta
+1,San Marino,SMR,San Marino
+1,Croatia,HRV,Croatia
+1,Albania,ALB,Albania
+1,Bosnia & Herzegovina,BIH,Bosnia and Herzegovina
+1,Montenegro,MNE,Montenegro
+1,Serbia,SRB,Serbia
+1,Greece,GRC,Greece
+1,Macedonia,MKD,North Macedonia
+1,Kosovo,XKX,Kosovo
+1,Bulgaria,BGR,Bulgaria
+1,Gibraltar,GIB,Gibraltar
+1,Sweden,SWE,Sweden
+1,Denmark,DNK,Denmark
+1,Estonia,EST,Estonia
+1,Latvia,LVA,Latvia
+1,Lithuania,LTU,Lithuania
+1,Belarus,BLR,Belarus
+1,Poland,POL,Poland
+1,Germany,DEU,Germany
+1,Czechia,CZE,Czechia
+1,Slovakia,SVK,Slovak Republic
+1,Hungary,HUN,Hungary
+1,Slovenia,SVN,Slovenia
+1,Austria,AUT,Austria
+1,Switzerland,CHE,Switzerland
+1,Liechtenstein,LIE,Liechtenstein
+1,Luxembourg,LUX,Luxembourg
+1,Belgium,BEL,Belgium
+1,United Kingdom,GBR,United Kingdom
+1,Ireland,IRL,Ireland
+1,Isle of Man,IMN,Isle of Man
+1,Faroe Is,FRO,Faroe Islands
+1,Iceland,ISL,Iceland
+1,Mongolia,MNG,Mongolia
+1,Maldives,MDV,Maldives
+1,Bhutan,BTN,Bhutan
+1,Afghanistan,AFG,Afghanistan
+1,Pakistan,PAK,Pakistan
+1,Nepal,NPL,Nepal
+1,Sri Lanka,LKA,Sri Lanka
+1,India,IND,India
+1,Bangladesh,BGD,Bangladesh
+1,Palau,PLW,Palau
+1,Nauru,NRU,Naoero
+1,Tuvalu,TUV,Tuvalu
+1,American Samoa,ASM,American Samoa
+1,Tonga,TON,Tonga
+1,Samoa,WSM,Samoa
+1,French Polynesia,PYF,French Polynesia
+1,Northern Mariana Is,MNP,Northern Mariana Islands
+1,Marshall Is,MHL,Marshall Islands
+1,Kiribati,KIR,Kiribati
+1,Fed States of Micronesia,FSM,"Micronesia, Fed. Sts."
+1,Guam,GUM,Guam
+1,Papua New Guinea,PNG,Papua New Guinea
+1,Solomon Is,SLB,Solomon Islands
+1,New Caledonia,NCL,New Caledonia
+1,New Zealand,NZL,New Zealand
+1,Fiji,FJI,Fiji
+1,Vanuatu,VUT,Vanuatu
+1,Indonesia,IDN,Indonesia
+1,Singapore,SGP,Singapore
+1,Brunei,BRN,Brunei Darussalam
+1,Philippines,PHL,Philippines
+1,Timor-Leste,TLS,Timor-Leste
+1,Malaysia,MYS,Malaysia
+1,Thailand,THA,Thailand
+1,Burma,MMR,Myanmar
+1,Laos,LAO,Lao PDR
+1,Cambodia,KHM,Cambodia
+1,Vietnam,VNM,Viet Nam
+1,Oman,OMN,Oman
+1,United Arab Emirates,ARE,United Arab Emirates
+1,Paraguay,PRY,Paraguay
+1,Argentina,ARG,Argentina
+1,Uruguay,URY,Uruguay
+1,Ecuador,ECU,Ecuador
+1,Venezuela,VEN,"Venezuela, RB"
+1,Suriname,SUR,Suriname
+1,Guyana,GUY,Guyana
+1,Colombia,COL,Colombia
+1,Peru,PER,Peru
+1,Brazil,BRA,Brazil
+1,El Salvador,SLV,El Salvador
+1,Guatemala,GTM,Guatemala
+1,Panama,PAN,Panama
+1,Costa Rica,CRI,Costa Rica
+1,Nicaragua,NIC,Nicaragua
+1,Honduras,HND,Honduras
+1,Belize,BLZ,Belize
+7,France + French Guiana + Guadeloupe + Martinique + Mayotte + Reunion + St Martin,FRA,France
+5,US Minor Pacific Is. Refuges + United States + United States (Alaska) + United States (Hawaii) + Wake I,USA,United States
+4,Ashmore & Cartier Is + Australia + Coral Sea Is + Heard I & McDonald Is,AUS,Australia
+3,Jan Mayen + Norway + Svalbard,NOR,Norway
+3,Spain + Spain (Africa) + Spain (Canary Is),ESP,Spain
+3,Portugal + Portugal (Azores) + Portugal (Madeira Is),PRT,Portugal
+2,Guernsey + Jersey,CHI,Channel Islands
+2,Netherlands + Netherlands (Caribbean),NLD,Netherlands
+2,Gaza Strip + West Bank,PSE,West Bank and Gaza

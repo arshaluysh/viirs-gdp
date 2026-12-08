@@ -1,0 +1,285 @@
+viirs_name,fips_code,regions,boundary_count,wb_name,wb_code,action,notes
+Abyei Area,UU,Africa,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Afghanistan,AF,S Asia,1,Afghanistan,AFG,exact,
+Akrotiri,AX,SW Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Aksai Chin,UU,S Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Albania,AL,Europe,1,Albania,ALB,exact,
+Algeria,AG,Africa,1,Algeria,DZA,exact,
+American Samoa,AQ,Oceania,1,American Samoa,ASM,exact,
+Andorra,AN,Europe,1,Andorra,AND,exact,
+Angola,AO,Africa,1,Angola,AGO,exact,
+Anguilla,AV,Caribbean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Antarctica,AY,Antarctica,4,,,exclude,Outside project scope
+Antigua & Barbuda,AC,Caribbean,1,Antigua and Barbuda,ATG,rename,Equivalent economy; standardized to World Bank name.
+Argentina,AR,South America,1,Argentina,ARG,exact,
+Armenia,AM,SW Asia,1,Armenia,ARM,exact,
+Aruba,AA,Caribbean,1,Aruba,ABW,exact,
+Ashmore & Cartier Is,AT,SE Asia,1,Australia,AUS,aggregate,Aggregated with Australia based on pragmatic geographical and administrative association.
+Australia,AS,Australia,1,Australia,AUS,exact,
+Austria,AU,Europe,1,Austria,AUT,exact,
+Azerbaijan,AJ,SW Asia,1,Azerbaijan,AZE,exact,
+"Bahamas, The",BF,North America,1,"Bahamas, The",BHS,exact,
+Bahrain,BA,SW Asia,1,Bahrain,BHR,exact,
+Bangladesh,BG,S Asia,1,Bangladesh,BGD,exact,
+Barbados,BB,Caribbean,1,Barbados,BRB,exact,
+Belarus,BO,Europe,1,Belarus,BLR,exact,
+Belgium,BE,Europe,1,Belgium,BEL,exact,
+Belize,BH,Central America,1,Belize,BLZ,exact,
+Benin,BN,Africa,1,Benin,BEN,exact,
+Bermuda,BD,North America,1,Bermuda,BMU,exact,
+Bhutan,BT,S Asia,1,Bhutan,BTN,exact,
+Bir Tawil,EG,Africa,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Bolivia,BL,South America,1,Bolivia,BOL,exact,
+Bosnia & Herzegovina,BK,Europe,1,Bosnia and Herzegovina,BIH,rename,Equivalent economy; standardized to World Bank name.
+Botswana,BC,Africa,1,Botswana,BWA,exact,
+Bouvet Island,BV,S Atlantic,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Brazil,BR,South America,1,Brazil,BRA,exact,
+British Indian Ocean Terr,IO,Indian Ocean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+British Virgin Is,VI,Caribbean,1,British Virgin Islands,VGB,rename,Equivalent economy; standardized to World Bank name.
+Brunei,BX,SE Asia,1,Brunei Darussalam,BRN,rename,Equivalent economy; standardized to World Bank name.
+Bulgaria,BU,Europe,1,Bulgaria,BGR,exact,
+Burkina Faso,UV,Africa,1,Burkina Faso,BFA,exact,
+Burma,BM,SE Asia,1,Myanmar,MMR,rename,Equivalent economy; standardized to World Bank name.
+Burundi,BY,Africa,1,Burundi,BDI,exact,
+Cabo Verde,CV,Africa,1,Cabo Verde,CPV,exact,
+Cambodia,CB,SE Asia,1,Cambodia,KHM,exact,
+Cameroon,CM,Africa,1,Cameroon,CMR,exact,
+Canada,CA,North America,8,Canada,CAN,exact,
+Cayman Is,CJ,Caribbean,1,Cayman Islands,CYM,rename,Equivalent economy; standardized to World Bank name.
+Central African Rep,CT,Africa,1,Central African Republic,CAF,rename,Equivalent economy; standardized to World Bank name.
+Chad,CD,Africa,1,Chad,TCD,exact,
+Chile,CI,South America,1,Chile,CHL,exact,
+China,CH,E Asia,4,China,CHN,exact,
+Christmas I,KT,Indian Ocean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Clipperton Island,IP,North America,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Cocos (Keeling) Is,CK,Indian Ocean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Colombia,CO,South America,1,Colombia,COL,exact,
+Comoros,CN,Africa,1,Comoros,COM,exact,
+Cook Is,CW,Oceania,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Coral Sea Is,CR,Australia,1,Australia,AUS,aggregate,Aggregated with Australia based on pragmatic geographical and administrative association.
+Costa Rica,CS,Central America,1,Costa Rica,CRI,exact,
+Cote d'Ivoire,IV,Africa,1,Cote d'Ivoire,CIV,exact,
+Croatia,HR,Europe,1,Croatia,HRV,exact,
+Cuba,CU,Caribbean,2,Cuba,CUB,exact,
+Curacao,UC,Caribbean,1,Curacao,CUW,exact,
+Cyprus,CY,SW Asia,1,Cyprus,CYP,exact,
+Czechia,EZ,Europe,1,Czechia,CZE,exact,
+Dem Rep of the Congo,CG,Africa,1,"Congo, Dem. Rep.",COD,rename,Equivalent economy; standardized to World Bank name.
+Demchok Area,UU,S Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Denmark,DA,Europe,1,Denmark,DNK,exact,
+Dhekelia,DX,SW Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Djibouti,DJ,Africa,1,Djibouti,DJI,exact,
+Dominica,DO,Caribbean,1,Dominica,DMA,exact,
+Dominican Republic,DR,Caribbean,1,Dominican Republic,DOM,exact,
+Dragonja River Mouth,UU,Europe,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Dramana-Shakatoe Area,UU,S Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Ecuador,EC,South America,1,Ecuador,ECU,exact,
+Egypt,EG,Africa,1,"Egypt, Arab Rep.",EGY,rename,Equivalent economy; standardized to World Bank name.
+El Salvador,ES,Central America,1,El Salvador,SLV,exact,
+Equatorial Guinea,EK,Africa,1,Equatorial Guinea,GNQ,exact,
+Eritrea,ER,Africa,1,Eritrea,ERI,exact,
+Estonia,EN,Europe,1,Estonia,EST,exact,
+Ethiopia,ET,Africa,1,Ethiopia,ETH,exact,
+Falkland Islands,FA,South America,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Faroe Is,FO,Europe,1,Faroe Islands,FRO,rename,Equivalent economy; standardized to World Bank name.
+Fed States of Micronesia,FM,Oceania,1,"Micronesia, Fed. Sts.",FSM,rename,Equivalent economy; standardized to World Bank name.
+Fiji,FJ,Oceania,1,Fiji,FJI,exact,
+Finland,FI,Europe,1,Finland,FIN,exact,
+France,FR,Europe,1,France,FRA,exact,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+French Guiana,FG,South America,1,France,FRA,aggregate,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+French Polynesia,FP,Oceania,1,French Polynesia,PYF,exact,
+French S & Antarctic Lands,FS,Indian Ocean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Gabon,GB,Africa,1,Gabon,GAB,exact,
+"Gambia, The",GA,Africa,1,"Gambia, The",GMB,exact,
+Gaza Strip,GZ,SW Asia,1,West Bank and Gaza,PSE,aggregate,Combine geometry with West Bank and Gaza before VIIRS extraction.
+Georgia,GG,SW Asia,1,Georgia,GEO,exact,
+Germany,GM,Europe,1,Germany,DEU,exact,
+Ghana,GH,Africa,1,Ghana,GHA,exact,
+Gibraltar,GI,Europe,1,Gibraltar,GIB,exact,
+Greece,GR,Europe,1,Greece,GRC,exact,
+Greenland,GL,North America,1,Greenland,GRL,exact,
+Grenada,GJ,Caribbean,1,Grenada,GRD,exact,
+Guadeloupe,GP,Caribbean,1,France,FRA,aggregate,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+Guam,GQ,Oceania,1,Guam,GUM,exact,
+Guatemala,GT,Central America,1,Guatemala,GTM,exact,
+Guernsey,GK,Europe,1,Channel Islands,CHI,aggregate,Combine geometry with Channel Islands before VIIRS extraction.
+Guinea,GV,Africa,1,Guinea,GIN,exact,
+Guinea-Bissau,PU,Africa,1,Guinea-Bissau,GNB,exact,
+Guyana,GY,South America,1,Guyana,GUY,exact,
+Haiti,HA,Caribbean,1,Haiti,HTI,exact,
+Halaib Triangle,SU,Africa,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Heard I & McDonald Is,HM,Indian Ocean,1,Australia,AUS,aggregate,Aggregated with Australia based on pragmatic geographical and administrative association.
+Honduras,HO,Central America,1,Honduras,HND,exact,
+Hong Kong,HK,E Asia,1,"Hong Kong SAR, China",HKG,rename,Equivalent economy; standardized to World Bank name.
+Hungary,HU,Europe,1,Hungary,HUN,exact,
+IN-CH Small Disputed Areas,UU,S Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Iceland,IC,Europe,1,Iceland,ISL,exact,
+India,IN,S Asia,1,India,IND,exact,
+Indonesia,ID,SE Asia,1,Indonesia,IDN,exact,
+Invernada Area,BR,South America,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Iran,IR,SW Asia,1,"Iran, Islamic Rep.",IRN,rename,Equivalent economy; standardized to World Bank name.
+Iraq,IZ,SW Asia,1,Iraq,IRQ,exact,
+Ireland,EI,Europe,1,Ireland,IRL,exact,
+Isla Brasilera,UU,South America,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Isle of Man,IM,Europe,1,Isle of Man,IMN,exact,
+Israel,IS,SW Asia,2,Israel,ISR,exact,
+Italy,IT,Europe,1,Italy,ITA,exact,
+Jamaica,JM,Caribbean,1,Jamaica,JAM,exact,
+Jan Mayen,JN,Europe,1,Norway,NOR,aggregate,Aggregated with Norway based on pragmatic geographical and administrative association.
+Japan,JA,E Asia,1,Japan,JPN,exact,
+Jersey,JE,Europe,1,Channel Islands,CHI,aggregate,Combine geometry with Channel Islands before VIIRS extraction.
+Jordan,JO,SW Asia,1,Jordan,JOR,exact,
+Kalapani Area,UU,S Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Kazakhstan,KZ,Central Asia,1,Kazakhstan,KAZ,exact,
+Kenya,KE,Africa,1,Kenya,KEN,exact,
+Kiribati,KR,Oceania,1,Kiribati,KIR,exact,
+"Korea, North",KN,E Asia,1,"Korea, Dem. People's Rep.",PRK,rename,Equivalent economy; standardized to World Bank name.
+"Korea, South",KS,E Asia,1,"Korea, Rep.",KOR,rename,Equivalent economy; standardized to World Bank name.
+Korean Is. (UN Jurisdiction),UU,E Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Kosovo,KV,Europe,1,Kosovo,XKX,exact,
+Koualou Area,UU,Africa,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Kuwait,KU,SW Asia,1,Kuwait,KWT,exact,
+Kyrgyzstan,KG,Central Asia,1,Kyrgyz Republic,KGZ,rename,Equivalent economy; standardized to World Bank name.
+Laos,LA,SE Asia,1,Lao PDR,LAO,rename,Equivalent economy; standardized to World Bank name.
+Latvia,LG,Europe,1,Latvia,LVA,exact,
+Lebanon,LE,SW Asia,1,Lebanon,LBN,exact,
+Lesotho,LT,Africa,1,Lesotho,LSO,exact,
+Liancourt Rocks,UU,E Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Liberia,LI,Africa,1,Liberia,LBR,exact,
+Libya,LY,Africa,1,Libya,LBY,exact,
+Liechtenstein,LS,Europe,1,Liechtenstein,LIE,exact,
+Lithuania,LH,Europe,1,Lithuania,LTU,exact,
+Luxembourg,LU,Europe,1,Luxembourg,LUX,exact,
+Macau,MC,E Asia,1,"Macao SAR, China",MAC,rename,Equivalent economy; standardized to World Bank name.
+Macedonia,MK,Europe,1,North Macedonia,MKD,rename,Equivalent economy; standardized to World Bank name.
+Madagascar,MA,Africa,1,Madagascar,MDG,exact,
+Malawi,MI,Africa,1,Malawi,MWI,exact,
+Malaysia,MY,SE Asia,1,Malaysia,MYS,exact,
+Maldives,MV,S Asia,1,Maldives,MDV,exact,
+Mali,ML,Africa,1,Mali,MLI,exact,
+Malta,MT,Europe,1,Malta,MLT,exact,
+Marshall Is,RM,Oceania,1,Marshall Islands,MHL,rename,Equivalent economy; standardized to World Bank name.
+Martinique,MB,Caribbean,1,France,FRA,aggregate,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+Mauritania,MR,Africa,1,Mauritania,MRT,exact,
+Mauritius,MP,Indian Ocean,1,Mauritius,MUS,exact,
+Mayotte,MF,Africa,1,France,FRA,aggregate,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+Mexico,MX,North America,1,Mexico,MEX,exact,
+Moldova,MD,Europe,1,Moldova,MDA,exact,
+Monaco,MN,Europe,1,Monaco,MCO,exact,
+Mongolia,MG,N Asia,1,Mongolia,MNG,exact,
+Montenegro,MJ,Europe,1,Montenegro,MNE,exact,
+Montserrat,MH,Caribbean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Morocco,MO,Africa,1,Morocco,MAR,exact,
+Mozambique,MZ,Africa,1,Mozambique,MOZ,exact,
+Namibia,WA,Africa,1,Namibia,NAM,exact,
+Nauru,NR,Oceania,1,Naoero,NRU,rename,Equivalent economy; standardized to World Bank name.
+Navassa I,BQ,Caribbean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Nepal,NP,S Asia,1,Nepal,NPL,exact,
+Netherlands,NL,Europe,1,Netherlands,NLD,exact,
+Netherlands (Caribbean),NL,Caribbean,1,Netherlands,NLD,aggregate,Aggregated with Netherlands based on pragmatic geographical and administrative association.
+New Caledonia,NC,Oceania,1,New Caledonia,NCL,exact,
+New Zealand,NZ,Oceania,1,New Zealand,NZL,exact,
+Nicaragua,NU,Central America,1,Nicaragua,NIC,exact,
+Niger,NG,Africa,1,Niger,NER,exact,
+Nigeria,NI,Africa,1,Nigeria,NGA,exact,
+Niue,NE,Oceania,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+No Man's Land,NM,SW Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Norfolk I,NF,Oceania,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Northern Mariana Is,CQ,Oceania,1,Northern Mariana Islands,MNP,rename,Equivalent economy; standardized to World Bank name.
+Norway,NO,Europe,1,Norway,NOR,exact,
+Oman,MU,SW Asia,1,Oman,OMN,exact,
+Pakistan,PK,S Asia,1,Pakistan,PAK,exact,
+Palau,PS,Oceania,1,Palau,PLW,exact,
+Panama,PM,Central America,1,Panama,PAN,exact,
+Papua New Guinea,PP,Oceania,1,Papua New Guinea,PNG,exact,
+Paracel Is,PF,SE Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Paraguay,PA,South America,1,Paraguay,PRY,exact,
+Peru,PE,South America,1,Peru,PER,exact,
+Philippines,RP,SE Asia,1,Philippines,PHL,exact,
+Pitcairn Is,PC,Oceania,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Poland,PL,Europe,1,Poland,POL,exact,
+Portugal,PO,Europe,1,Portugal,PRT,exact,
+Portugal (Azores),PO,Europe,1,Portugal,PRT,aggregate,Combine geometry with Portugal before VIIRS extraction.
+Portugal (Madeira Is),PO,Africa,1,Portugal,PRT,aggregate,Combine geometry with Portugal before VIIRS extraction.
+Puerto Rico,RQ,Caribbean,1,Puerto Rico (US),PRI,rename,Equivalent economy; standardized to World Bank name.
+Qatar,QA,SW Asia,1,Qatar,QAT,exact,
+Rep of the Congo,CF,Africa,1,"Congo, Rep.",COG,rename,Equivalent economy; standardized to World Bank name.
+Reunion,RE,Indian Ocean,1,France,FRA,aggregate,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+Romania,RO,Europe,1,Romania,ROU,exact,
+Russia,RS,"Europe, N Asia",6,Russian Federation,RUS,rename,Equivalent economy; standardized to World Bank name.
+Rwanda,RW,Africa,1,Rwanda,RWA,exact,
+S Georgia & S Sandwich Is,SX,S Atlantic,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Saint Lucia,ST,Caribbean,1,St. Lucia,LCA,rename,Equivalent economy; standardized to World Bank name.
+Samoa,WS,Oceania,1,Samoa,WSM,exact,
+San Marino,SM,Europe,1,San Marino,SMR,exact,
+Sao Tome & Principe,TP,Africa,1,Sao Tome and Principe,STP,rename,Equivalent economy; standardized to World Bank name.
+Saudi Arabia,SA,SW Asia,1,Saudi Arabia,SAU,exact,
+Senegal,SG,Africa,1,Senegal,SEN,exact,
+Senkakus,UU,E Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Serbia,RI,Europe,1,Serbia,SRB,exact,
+Seychelles,SE,Indian Ocean,1,Seychelles,SYC,exact,
+Siachen-Saltoro Area,UU,S Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Sierra Leone,SL,Africa,1,Sierra Leone,SLE,exact,
+Sinafir & Tiran Is.,UU,SW Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Singapore,SN,SE Asia,1,Singapore,SGP,exact,
+Sint Maarten,NN,Caribbean,1,Sint Maarten (Dutch part),SXM,rename,Equivalent economy; standardized to World Bank name.
+Slovakia,LO,Europe,1,Slovak Republic,SVK,rename,Equivalent economy; standardized to World Bank name.
+Slovenia,SI,Europe,1,Slovenia,SVN,exact,
+Solomon Is,BP,Oceania,1,Solomon Islands,SLB,rename,Equivalent economy; standardized to World Bank name.
+Somalia,SO,Africa,1,"Somalia, Fed. Rep.",SOM,rename,Equivalent economy; standardized to World Bank name.
+South Africa,SF,Africa,1,South Africa,ZAF,exact,
+South Sudan,OD,Africa,1,South Sudan,SSD,exact,
+Spain,SP,Europe,1,Spain,ESP,exact,
+Spain (Africa),SP,Africa,1,Spain,ESP,aggregate,Combine geometry with Spain before VIIRS extraction.
+Spain (Canary Is),SP,Africa,1,Spain,ESP,aggregate,Combine geometry with Spain before VIIRS extraction.
+Spratly Is,PG,SE Asia,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Sri Lanka,CE,S Asia,1,Sri Lanka,LKA,exact,
+St Barthelemy,TB,Caribbean,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+St Helena,SH,S Atlantic,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+St Kitts & Nevis,SC,Caribbean,1,St. Kitts and Nevis,KNA,rename,Equivalent economy; standardized to World Bank name.
+St Martin,RN,Caribbean,1,France,FRA,aggregate,GDP coverage supported by INSEE national accounts methodology and 2023-2024 World Bank GDP comparison. Population coverage not independently verified.
+St Pierre & Miquelon,SB,North America,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+St Vincent & the Grenadines,VC,Caribbean,1,St. Vincent and the Grenadines,VCT,rename,Equivalent economy; standardized to World Bank name.
+Sudan,SU,Africa,1,Sudan,SDN,exact,
+Suriname,NS,South America,1,Suriname,SUR,exact,
+Svalbard,SV,Europe,1,Norway,NOR,aggregate,Aggregated with Norway based on pragmatic geographical and administrative association.
+Swaziland,WZ,Africa,1,Eswatini,SWZ,rename,Equivalent economy; standardized to World Bank name.
+Sweden,SW,Europe,1,Sweden,SWE,exact,
+Switzerland,SZ,Europe,1,Switzerland,CHE,exact,
+Syria,SY,SW Asia,5,Syrian Arab Republic,SYR,rename,Equivalent economy; standardized to World Bank name.
+Taiwan,TW,E Asia,1,,,exclude,Economically significant territory without a matching record in the selected World Bank dataset. Potential external prediction case.
+Tajikistan,TI,Central Asia,1,Tajikistan,TJK,exact,
+Tanzania,TZ,Africa,1,Tanzania,TZA,exact,
+Thailand,TH,SE Asia,1,Thailand,THA,exact,
+Timor-Leste,TT,SE Asia,1,Timor-Leste,TLS,exact,
+Togo,TO,Africa,1,Togo,TGO,exact,
+Tokelau,TL,Oceania,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Tonga,TN,Oceania,1,Tonga,TON,exact,
+Trinidad & Tobago,TD,Caribbean,1,Trinidad and Tobago,TTO,rename,Equivalent economy; standardized to World Bank name.
+Tunisia,TS,Africa,1,Tunisia,TUN,exact,
+Turkey,TU,SW Asia,1,Turkiye,TUR,rename,Equivalent economy; standardized to World Bank name.
+Turkmenistan,TX,Central Asia,1,Turkmenistan,TKM,exact,
+Turks & Caicos Is,TK,North America,1,Turks and Caicos Islands,TCA,rename,Equivalent economy; standardized to World Bank name.
+Tuvalu,TV,Oceania,1,Tuvalu,TUV,exact,
+US Minor Pacific Is. Refuges,UM,Oceania,1,United States,USA,aggregate,Aggregated with United States based on pragmatic geographical and administrative association.
+US Virgin Is,VQ,Caribbean,1,Virgin Islands (U.S.),VIR,rename,Equivalent economy; standardized to World Bank name.
+Uganda,UG,Africa,1,Uganda,UGA,exact,
+Ukraine,UP,Europe,1,Ukraine,UKR,exact,
+United Arab Emirates,AE,SW Asia,1,United Arab Emirates,ARE,exact,
+United Kingdom,UK,Europe,1,United Kingdom,GBR,exact,
+United States,US,North America,4,United States,USA,exact,
+United States (Alaska),US,North America,1,United States,USA,aggregate,Combine geometry with United States before VIIRS extraction.
+United States (Hawaii),US,Oceania,1,United States,USA,aggregate,Combine geometry with United States before VIIRS extraction.
+Uruguay,UY,South America,1,Uruguay,URY,exact,
+Uzbekistan,UZ,Central Asia,1,Uzbekistan,UZB,exact,
+Vanuatu,NH,Oceania,1,Vanuatu,VUT,exact,
+Vatican City,VT,Europe,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Venezuela,VE,South America,1,"Venezuela, RB",VEN,rename,Equivalent economy; standardized to World Bank name.
+Vietnam,VM,SE Asia,1,Viet Nam,VNM,rename,Equivalent economy; standardized to World Bank name.
+Wake I,WQ,Oceania,1,United States,USA,aggregate,Aggregated with United States based on pragmatic geographical and administrative association.
+Wallis & Futuna,WF,Oceania,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+West Bank,WE,SW Asia,2,West Bank and Gaza,PSE,aggregate,Combine geometry with West Bank and Gaza before VIIRS extraction.
+Western Sahara,WI,Africa,1,,,exclude,No matching World Bank economy or uncertain territorial coverage; excluded to maintain analytical consistency.
+Yemen,YM,SW Asia,1,"Yemen, Rep.",YEM,rename,Equivalent economy; standardized to World Bank name.
+Zambia,ZA,Africa,1,Zambia,ZMB,exact,
+Zimbabwe,ZI,Africa,1,Zimbabwe,ZWE,exact,

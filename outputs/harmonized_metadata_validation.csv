@@ -1,0 +1,12 @@
+Validation,Result
+Total economies,PASS
+Unique economy codes,PASS
+Unique economy names,PASS
+Constituent entities,PASS
+Single-entity economies,PASS
+Multi-entity economies,PASS
+No missing values,PASS
+Country codes match,PASS
+Country names match,PASS
+Entity counts match,PASS
+Constituent names match,PASS
