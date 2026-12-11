@@ -1,3 +1,5 @@
+# Chat GPT generated code (from human-made notebook)
+
 """
 VIIRS Annual Data Validation
 ----------------------------

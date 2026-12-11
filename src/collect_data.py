@@ -1,3 +1,4 @@
+# Chat GPT generated code
 
 """
 VIIRS annual nighttime lights data collection.
